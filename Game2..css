@@ -2,14 +2,15 @@ body {
     text-align: center;
     display: flex;
     justify-content: center;
-    background-color: rgba(51, 49, 3, 0.745);
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
 }
 
 .main {
-    background-color: rgba(182, 217, 232, 0.943);
+    background-color: rgba(232, 239, 242, 0.943);
     height: 38rem;
     width: 38rem;
     margin-top: 5px;
+    border-radius: 20px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.823);
 
 }
@@ -25,6 +26,14 @@ h2 {
     border-radius: 20%;
     border: 10px solid black;
     margin: 2.5rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.823);
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
 }
 
 .container {
@@ -33,19 +42,19 @@ h2 {
 }
 
 .yellow {
-    background-color: #f99b45;
+    background-color: #ffbe0b;
 }
 
 .red {
-    background-color: #d95980;
+    background-color: #ff4d6d;
 }
 
 .purple {
-    background-color: #819ff9;
+    background-color: #5e72eb;
 }
 
 .green {
-    background-color: #63aac0;
+    background-color: #2ec4b6;
 }
 
 .flash {
